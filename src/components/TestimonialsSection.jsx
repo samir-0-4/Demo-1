@@ -6,13 +6,14 @@ import { SectionHeader } from './ui/SectionHeader';
 
 export function TestimonialsSection() {
   return (
-    <section className="bg-[#FAF8F4] py-20 sm:py-24">
+    <section className="bg-white py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <SectionHeader
+            align="center"
             eyebrow="Student Voices"
             demoLabel="Sample Demo Testimonials"
-            title="What thoughtful guidance feels like across the academic year"
+            title="What Thoughtful Guidance Feels Like Across the Academic Year"
             description="Illustrative sample student perspectives demonstrating how authentic classroom feedback builds trust with visiting parents."
           />
         </Reveal>

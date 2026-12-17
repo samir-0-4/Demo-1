@@ -6,28 +6,28 @@ import { SectionHeader } from './ui/SectionHeader';
 
 export function FacultySection() {
   return (
-    <section id="faculty" className="bg-[#FAF8F4] py-20 sm:py-24">
+    <section id="faculty" className="bg-white py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-6 border-b border-[#E6DDD0] pb-8 lg:flex-row lg:items-end">
-          <Reveal>
-            <SectionHeader
-              eyebrow="Academic Mentors"
-              demoLabel="Illustrative Faculty Profiles"
-              title="Dedicated subject specialists leading every classroom"
-              description="Experienced mentors are the cornerstone of student trust. Below are fictional profile cards demonstrating how institute faculty credentials can be presented."
-            />
-          </Reveal>
-          <p className="max-w-sm rounded-lg border border-[#E6DDD0] bg-[#F4EFE6] px-4 py-3 text-xs leading-relaxed text-slate-700">
-            <strong className="font-semibold text-[#101B35]">Demo Disclosure:</strong> Names,
-            portraits, and qualifications shown here are illustrative placeholders and do not
-            represent real teaching staff.
-          </p>
+        <Reveal>
+          <SectionHeader
+            align="center"
+            eyebrow="Academic Mentors"
+            demoLabel="Illustrative Faculty Profiles"
+            title="Experienced Educators Guiding Every Batch"
+            description="Fictional faculty cards demonstrating how subject mentors, qualifications, and teaching focus areas can be presented clearly to families."
+          />
+        </Reveal>
+
+        <div className="mx-auto mt-6 max-w-2xl rounded-lg border border-[#E6DDD0] bg-[#FAF8F4] px-4 py-3 text-center text-xs leading-relaxed text-slate-700">
+          <strong className="font-semibold text-[#101B35]">Demo Disclosure:</strong> Names,
+          portraits, and qualifications shown below are illustrative placeholders and do not
+          imply real teaching staff.
         </div>
 
         <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
           {facultyData.map((mentor, idx) => (
             <Reveal key={mentor.id} delayMs={idx * 70}>
-              <article className="flex h-full flex-col overflow-hidden rounded-xl border border-[#E6DDD0] bg-[#F4EFE6]/55">
+              <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-[#E6DDD0] border-t-4 border-t-[#101B35] bg-[#FAF8F4] shadow-sm">
                 <ImageWithFallback
                   src={mentor.image}
                   alt={mentor.imageAlt}
@@ -65,7 +65,7 @@ export function FacultySection() {
                     {mentor.focusTags.map((tag) => (
                       <span
                         key={tag}
-                        className="rounded-md border border-[#E6DDD0] bg-[#FAF8F4] px-2.5 py-1 text-xs font-medium text-slate-700"
+                        className="rounded-md border border-[#E6DDD0] bg-white px-2.5 py-1 text-xs font-medium text-slate-700"
                       >
                         {tag}
                       </span>

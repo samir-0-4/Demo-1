@@ -36,8 +36,11 @@ A production-quality sales demonstration website built for a fictional Indian co
 ├── src/
 │   ├── assets/
 │   │   └── images/                 # Local bespoke photography (bundled by Vite)
+│   │       ├── hero-student.jpg
 │   │       ├── hero-mentorship.jpg
 │   │       ├── about-classroom.jpg
+│   │       ├── study-material.jpg
+│   │       ├── test-series.jpg
 │   │       ├── faculty-physics.jpg
 │   │       ├── faculty-biology.jpg
 │   │       └── faculty-maths.jpg
@@ -158,6 +161,6 @@ Before launching this site for a real coaching institute client, replace **every
 - Replace `Kabir Sharma`, `Sneha Kulkarni`, and `Aditya Verma` with genuine, verified student/parent reviews.
 
 ### 7. Visual Brand Assets & SEO Metadata
-- `src/assets/images/hero-mentorship.jpg` & `about-classroom.jpg`: Replace with genuine photography of the client's own campus, classrooms, and mentoring sessions.
+- `src/assets/images/hero-student.jpg`, `hero-mentorship.jpg`, `about-classroom.jpg`, `study-material.jpg`, and `test-series.jpg`: Replace with genuine photography of the client's own students, campus, classrooms, study books, and testing rooms.
 - `public/favicon.svg` & `src/components/ui/BrandLogo.jsx`: Replace the geometric EduPrime SVG crest with the client's official logo mark.
 - `index.html`: Update `<title>`, `<meta name="description">`, `og:title`, `og:description`, and add an `og:image` URL pointing to the client's live domain.
