@@ -112,6 +112,12 @@ A production-quality sales demonstration website built for a fictional Indian co
 
 Because this is a static React + Vite single-page application (`dist/`), it deploys in under a minute on any static host:
 
+### GitHub Pages (Included Workflow)
+This project is pre-configured with `base: './'` in `vite.config.js` and an automated GitHub Actions workflow in `.github/workflows/deploy.yml`:
+1. Push the `main` branch to GitHub (`git push -u origin main`).
+2. In your GitHub repository, go to **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
+3. The workflow builds `dist/` and deploys live to `https://<username>.github.io/<repo>/`.
+
 ### Vercel
 1. Push the repository to GitHub (`git push -u origin main`).
 2. Import the repository in Vercel.
